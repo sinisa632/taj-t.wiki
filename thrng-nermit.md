@@ -1,1 +1,3 @@
-# [[Pṭ̄hm kāl 1]]
+# [[thrng]] [[nermit]]
+
+#  [[Pṭ̄hm kāl 1]]
